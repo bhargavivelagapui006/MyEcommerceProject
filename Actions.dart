@@ -26,7 +26,7 @@ class _TestWidgetsState extends State<TestWidgets> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-          title: Text("Whatsapp"),
+          title: Text("WhatsApp"),
           backgroundColor: Colors.orange,
           actions: [
             Icon(Icons.person),
