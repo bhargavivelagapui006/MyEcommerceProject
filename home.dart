@@ -9,7 +9,7 @@ class HomeWidget extends StatelessWidget {
             
           
        body: Center(child: 
-       Text("Home page",style: TextStyle(fontSize: 35),)),
+       Text("My Home",style: TextStyle(fontSize: 35),)),
 
     );
   }
