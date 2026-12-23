@@ -37,7 +37,7 @@ class _FlashScreenState extends State<FlashScreen> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.purple,
-        title: Text("Flash Screen"),
+        title: Text("Flash"),
         centerTitle: true,
       
       ),
